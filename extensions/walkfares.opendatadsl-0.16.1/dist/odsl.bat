@@ -1,0 +1,1 @@
+"%JAVA_HOME%/bin/java" -cp odsl-debug.jar com.opendatadsl.odsl.CLI %*

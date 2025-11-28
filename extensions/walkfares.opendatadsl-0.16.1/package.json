@@ -1,0 +1,273 @@
+{
+	"name": "opendatadsl",
+	"publisher": "Walkfares",
+	"displayName": "OpenDataDSL",
+	"license": "LGPL",
+	"icon": "logo.png",
+	"description": "The development environment for OpenDataDSL",
+	"version": "0.16.1",
+	"private": true,
+	"activationEvents": [
+		"onLanguage:html",
+		"onLanguage:markdown",
+		"onLanguage:css",
+		"onLanguage:mustache",
+		"onDebug",
+		"onCommand:extension.odsl.getProgramName",
+		"onCommand:extension.odsl.debugEditorContents",
+		"onWebviewPanel:odsl"
+	],
+	"main": "./out/extension",
+	"engines": {
+		"vscode": "^1.47.0"
+	},
+	"categories": [
+		"Debuggers",
+		"Programming Languages"
+	],
+	"keywords": [
+		"odsl",
+		"MongoDB"
+	],
+	"contributes": {
+		"viewsContainers": {
+			"activitybar": [
+				{
+					"id": "odsl-explorer",
+					"title": "ODSL Explorer",
+					"icon": "logo.png"
+				}
+			]
+		},
+		"views": {
+			"odsl-explorer": [
+				{
+					"id": "odslRepository",
+					"name": "Services"
+				}
+			]
+		},
+		"menus": {
+			"editor/context": [
+				{
+					"command": "odsl.debugEditorContents",
+					"when": "resourceLangId == odsl",
+					"group": "1_run@20"
+				},
+				{
+					"command": "odsl.debugODSLRegion",
+					"when": "resourceLangId == odsl",
+					"group": "1_run@20"
+				},
+				{
+					"command": "odsl.runSelectedText",
+					"when": "resourceLangId == odsl",
+					"group": "1_run@20"
+				},
+				{
+					"command": "odsl.uploadScript",
+					"when": "resourceLangId == odsl || resourceExtname == .html || resourceExtname == .mustache || resourceExtname == .css || resourceExtname == .py || resourceExtname == .js || resourceExtname == .mjs || resourceExtname == .cjs",
+					"group": "1_run@20"
+				},
+				{
+					"command": "odsl.uploadDocument",
+					"when": "resourceExtname == .md",
+					"group": "1_run@20"
+				}
+			],
+			"view/item/context": [
+				{
+					"command": "odsl.copyName",
+					"when": "view == odslRepository && viewItem =~ /^item:.*$/"
+				},
+				{
+					"command": "odsl.editCode",
+					"when": "view == odslRepository && viewItem =~ /^item:.*$/"
+				},
+				{
+					"command": "odsl.deleteElement",
+					"when": "view == odslRepository && viewItem =~ /^item:.*$/"
+				},
+				{
+					"command": "odsl.refreshTreeElement",
+					"when": "view == odslRepository && viewItem =~ /^service:.*$/"
+				},
+				{
+					"command": "odsl.createNew",
+					"when": "view == odslRepository && viewItem =~ /^service:.*$/"
+				}
+			]
+		},
+		"languages": [
+			{
+				"id": "odsl",
+				"aliases": [
+					"OpenDataDSL",
+					"odsl"
+				],
+				"extensions": [
+					".odsl"
+				],
+				"configuration": "./language-configuration.json"
+			}
+		],
+		"grammars": [
+			{
+				"language": "odsl",
+				"scopeName": "source.odsl",
+				"path": "./syntaxes/odsl.tmLanguage.json"
+			}
+		],
+		"snippets": [
+			{
+				"language": "odsl",
+				"path": "./snippets/odsl.json"
+			}
+		],
+		"commands": [
+			{
+				"command": "odsl.debugEditorContents",
+				"title": "Debug Editor Contents",
+				"icon": "$(debug-alt)"
+			},
+			{
+				"command": "odsl.debugODSLRegion",
+				"title": "Debug Region",
+				"icon": "$(debug-alt)"
+			},
+			{
+				"command": "odsl.runSelectedText",
+				"title": "Run Selected Text",
+				"icon": "logo.png"
+			},
+			{
+				"command": "odsl.uploadScript",
+				"title": "Upload this script",
+				"icon": "logo.png"
+			},
+			{
+				"command": "odsl.uploadDocument",
+				"title": "Upload this document",
+				"icon": "logo.png"
+			},
+			{
+				"command": "odsl.refreshTreeElement",
+				"title": "Refresh"
+			},
+			{
+				"command": "odsl.createNew",
+				"title": "Create New Item"
+			},
+			{
+				"command": "odsl.copyName",
+				"title": "Copy Name"
+			},
+			{
+				"command": "odsl.editCode",
+				"title": "Edit"
+			},
+			{
+				"command": "odsl.deleteElement",
+				"title": "Delete"
+			}
+		],
+		"configuration": {
+			"title": "ODSL",
+			"properties": {
+				"odsl.port": {
+					"type": "integer",
+					"default": 8008,
+					"description": "Port to connect to the ODSL process"
+				}
+			}
+		},
+		"breakpoints": [
+			{
+				"language": "odsl"
+			}
+		],
+		"debuggers": [
+			{
+				"type": "odsl",
+				"label": "ODSL Debug",
+				"program": "./out/debugAdapter.js",
+				"runtime": "node",
+				"configurationAttributes": {
+					"launch": {
+						"required": [
+							"program"
+						],
+						"properties": {
+							"program": {
+								"type": "string",
+								"description": "Absolute path to a text file.",
+								"default": "${workspaceFolder}/${command:AskForProgramName}"
+							},
+							"stopOnEntry": {
+								"type": "boolean",
+								"description": "Automatically stop after launch.",
+								"default": true
+							},
+							"trace": {
+								"type": "boolean",
+								"description": "Enable logging of the Debug Adapter Protocol.",
+								"default": true
+							}
+						}
+					}
+				},
+				"initialConfigurations": [
+					{
+						"type": "odsl",
+						"request": "launch",
+						"name": "Ask for file name",
+						"program": "${workspaceFolder}/${command:AskForProgramName}",
+						"stopOnEntry": true
+					}
+				],
+				"configurationSnippets": [
+					{
+						"label": "ODSL Debug: Launch",
+						"description": "A new configuration for 'debugging' an OpenDSL script.",
+						"body": {
+							"type": "odsl",
+							"request": "launch",
+							"name": "Ask for file name",
+							"program": "^\"\\${workspaceFolder}/\\${command:AskForProgramName}\"",
+							"stopOnEntry": true
+						}
+					}
+				],
+				"variables": {
+					"AskForProgramName": "extension.odsl.getProgramName"
+				}
+			}
+		]
+	},
+	"scripts": {
+		"vscode:prepublish": "npm run compile",
+		"vscode:build": "vsce package -o build.vsix",
+		"vscode:publish": "vsce publish patch",
+		"vscode:publishMinor": "vsce publish minor",
+		"compile": "tsc -p ./",
+		"watch": "tsc -watch -p ./",
+		"test": "npm run compile && node ./node_modules/vscode/bin/test"
+	},
+	"dependencies": {
+		"is-port-reachable": "^3.0.0",
+		"mxgraph": "^4.2.0",
+		"shelljs": "^0.8.4",
+		"vscode-debugadapter": "^1.41.1",
+		"vscode-languageclient": "^6.1.3"
+	},
+	"devDependencies": {
+		"@types/node": "^14.0.23",
+		"@types/vscode": "^1.1.37",
+		"typescript": "^3.9.10"
+	},
+	"__metadata": {
+		"installedTimestamp": 1764349416839,
+		"targetPlatform": "undefined",
+		"size": 115732240
+	}
+}

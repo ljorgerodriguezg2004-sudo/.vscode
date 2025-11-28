@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.0 (Python 3.12.1 on win32)" generated="2024-02-03T21:55:47.299939" rpa="false" schemaversion="5">
+<suite id="s1" name="Simple" source="E:\develop\robot\robotframework-gherkin-parser\examples\simple">
+<suite id="s1-s1" name="Features" source="E:\develop\robot\robotframework-gherkin-parser\examples\simple\features">
+<kw name="Log" owner="BuiltIn" type="SETUP">
+<msg time="2024-02-03T21:55:47.394057" level="INFO">Suite Setup</msg>
+<arg>Suite Setup</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-02-03T21:55:47.394057" elapsed="0.016681"/>
+</kw>
+<suite id="s1-s1-s1" name="Minimal" source="E:\develop\robot\robotframework-gherkin-parser\examples\simple\features\Minimal.feature">
+<kw name="Run Keywords" owner="BuiltIn" type="SETUP">
+<kw name="before_suite" owner="hooks">
+<kw name="Log" owner="BuiltIn">
+<msg time="2024-02-03T21:55:47.438568" level="INFO">hook before suite</msg>
+<arg>hook before suite</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-02-03T21:55:47.438568" elapsed="0.000000"/>
+</kw>
+<tag>hook:before-suite</tag>
+<status status="PASS" start="2024-02-03T21:55:47.438568" elapsed="0.000000"/>
+</kw>
+<kw name="before_feature" owner="step_impls">
+<msg time="2024-02-03T21:55:47.438568" level="INFO">I'm doing something in lang</msg>
+<tag>hook:before-feature</tag>
+<status status="PASS" start="2024-02-03T21:55:47.438568" elapsed="0.000000"/>
+</kw>
+<arg>hooks.before_suite</arg>
+<arg>AND</arg>
+<arg>step_impls.before_feature</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2024-02-03T21:55:47.437465" elapsed="0.001103"/>
+</kw>
+<test id="s1-s1-s1-t1" name="minimalistic" line="5">
+<kw name="Run Keywords" owner="BuiltIn" type="SETUP">
+<kw name="before_test" owner="hooks">
+<kw name="Log" owner="BuiltIn">
+<msg time="2024-02-03T21:55:58.201424" level="INFO">before test</msg>
+<arg>before test</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-02-03T21:55:58.199444" elapsed="0.002980"/>
+</kw>
+<kw name="Fail" owner="BuiltIn">
+<msg time="2024-02-03T21:55:58.204586" level="FAIL">har har test</msg>
+<arg>har har test</arg>
+<doc>Fails the test with the given message and optionally alters its tags.</doc>
+<status status="FAIL" start="2024-02-03T21:55:58.202424" elapsed="0.007520">har har test</status>
+</kw>
+<tag>hook:before-test</tag>
+<status status="FAIL" start="2024-02-03T21:55:58.197456" elapsed="2.782844">har har test</status>
+</kw>
+<arg>hooks.before_test</arg>
+<arg>AND</arg>
+<arg>Log</arg>
+<arg>Test Teardown</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="FAIL" start="2024-02-03T21:55:58.196446" elapsed="3.840320">har har test</status>
+</kw>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2024-02-03T21:56:02.804359" level="INFO">Test Teardown</msg>
+<arg>Test Teardown</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-02-03T21:56:02.803289" elapsed="0.001594"/>
+</kw>
+<tag>browser</tag>
+<tag>minimal</tag>
+<status status="FAIL" start="2024-02-03T21:55:47.438568" elapsed="15.368149">Setup failed:
+har har test</status>
+</test>
+<kw name="Run Keywords" owner="BuiltIn" type="TEARDOWN">
+<kw name="before_suite" owner="hooks">
+<kw name="Log" owner="BuiltIn">
+<msg time="2024-02-03T21:56:02.816202" level="INFO">hook before suite</msg>
+<arg>hook before suite</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-02-03T21:56:02.813651" elapsed="0.002551"/>
+</kw>
+<tag>hook:before-suite</tag>
+<status status="PASS" start="2024-02-03T21:56:02.813651" elapsed="0.003560"/>
+</kw>
+<kw name="before_feature" owner="step_impls">
+<msg time="2024-02-03T21:56:02.819209" level="INFO">I'm doing something in lang</msg>
+<tag>hook:before-feature</tag>
+<status status="PASS" start="2024-02-03T21:56:02.818210" elapsed="0.002000"/>
+</kw>
+<arg>hooks.before_suite</arg>
+<arg>AND</arg>
+<arg>step_impls.before_feature</arg>
+<doc>Executes all the given keywords in a sequence.</doc>
+<status status="PASS" start="2024-02-03T21:56:02.811231" elapsed="0.008979"/>
+</kw>
+<meta name="Tags">browser</meta>
+<status status="FAIL" start="2024-02-03T21:55:47.411432" elapsed="15.408778"/>
+</suite>
+<kw name="Log" owner="BuiltIn" type="TEARDOWN">
+<msg time="2024-02-03T21:56:02.822450" level="INFO">Suite Teardown</msg>
+<arg>Suite Teardown</arg>
+<doc>Logs the given message with the given level.</doc>
+<status status="PASS" start="2024-02-03T21:56:02.822450" elapsed="0.000000"/>
+</kw>
+<status status="FAIL" start="2024-02-03T21:55:47.378424" elapsed="15.444026"/>
+</suite>
+<status status="FAIL" start="2024-02-03T21:55:47.299939" elapsed="15.534041"/>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="1" skip="0">browser</stat>
+<stat pass="0" fail="1" skip="0">minimal</stat>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Simple">Simple</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1" name="Features">Simple.Features</stat>
+<stat pass="0" fail="1" skip="0" id="s1-s1-s1" name="Minimal">Simple.Features.Minimal</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

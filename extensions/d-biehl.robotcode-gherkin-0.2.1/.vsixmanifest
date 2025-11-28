@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+		<Metadata>
+			<Identity Language="en-US" Id="robotcode-gherkin" Version="0.2.1" Publisher="d-biehl" />
+			<DisplayName>RobotCode GherkinParser Support</DisplayName>
+			<Description xml:space="preserve">GherkinParser Support for RobotCode and Robot Framework</Description>
+			<Tags>Test,Testing,RobotFramework,Robot Framework,Robot,Keyword Driven,Data Driven,Acceptance Testing,Acceptance Test Driven Development,Test Driven,Behavior Driven Development,BDD,Behavior Driven Testing,BDT,Robotic Process Automation,RPA,gherkin,Gherkin,Cucumber,__ext_feature,markdown,Markdown,__ext_featuremd,__sponsor_extension</Tags>
+			<Categories>Programming Languages,Testing,Debuggers,Formatters,Linters</Categories>
+			<GalleryFlags>Public</GalleryFlags>
+			
+			<Properties>
+				<Property Id="Microsoft.VisualStudio.Code.Engine" Value="^1.82.0" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionDependencies" Value="d-biehl.robotcode" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionPack" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="workspace" />
+				<Property Id="Microsoft.VisualStudio.Code.LocalizedLanguages" Value="" />
+				
+				<Property Id="Microsoft.VisualStudio.Code.SponsorLink" Value="https://github.com/sponsors/d-biehl" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Source" Value="https://github.com/d-biehl/robotframework-gherkin-parser.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Getstarted" Value="https://github.com/d-biehl/robotframework-gherkin-parser.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.GitHub" Value="https://github.com/d-biehl/robotframework-gherkin-parser.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Support" Value="https://github.com/d-biehl/robotframework-gherkin-parser/issues" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Learn" Value="https://github.com/d-biehl/robotframework-gherkin-parser" />
+				<Property Id="Microsoft.VisualStudio.Services.Branding.Color" Value="#111111" />
+				<Property Id="Microsoft.VisualStudio.Services.Branding.Theme" Value="dark" />
+				<Property Id="Microsoft.VisualStudio.Services.GitHubFlavoredMarkdown" Value="true" />
+				<Property Id="Microsoft.VisualStudio.Services.Content.Pricing" Value="Free"/>
+
+				
+				
+			</Properties>
+			<License>extension/LICENSE.txt</License>
+			<Icon>extension/icons/icon.png</Icon>
+		</Metadata>
+		<Installation>
+			<InstallationTarget Id="Microsoft.VisualStudio.Code"/>
+		</Installation>
+		<Dependencies/>
+		<Assets>
+			<Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true" />
+			<Asset Type="Microsoft.VisualStudio.Services.Content.Details" Path="extension/README.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Content.Changelog" Path="extension/CHANGELOG.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Content.License" Path="extension/LICENSE.txt" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Icons.Default" Path="extension/icons/icon.png" Addressable="true" />
+		</Assets>
+	</PackageManifest>

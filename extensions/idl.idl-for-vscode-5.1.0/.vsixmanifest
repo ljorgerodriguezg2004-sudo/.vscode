@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+	<PackageManifest Version="2.0.0" xmlns="http://schemas.microsoft.com/developer/vsx-schema/2011" xmlns:d="http://schemas.microsoft.com/developer/vsx-schema-design/2011">
+		<Metadata>
+			<Identity Language="en-US" Id="idl-for-vscode" Version="5.1.0" Publisher="idl" />
+			<DisplayName>IDL for VSCode</DisplayName>
+			<Description xml:space="preserve">IDL syntax highlighting, code snippets, running IDL programs, notebooks, and much more!</Description>
+			<Tags>theme,color-theme,icon-theme,snippet,debuggers,json,idl,IDL,__ext_pro,__ext_prodef,idl-md-injection,IDL Markdown Code Blocks,idl-notebook,IDL Notebook,__ext_idlnb,idl-log,IDL Log File,__ext_idllog,Task,task,__ext_task,Style,style,__ext_style,Model,model,__ext_model,EVS,evs,__ext_evs,EPT,ept,__ext_ept,__web_extension</Tags>
+			<Categories>Debuggers,Formatters,Linters,Programming Languages,Snippets,Themes,AI,Notebooks</Categories>
+			<GalleryFlags>Public</GalleryFlags>
+			
+			<Properties>
+				<Property Id="Microsoft.VisualStudio.Code.Engine" Value="^1.100.0" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionDependencies" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionPack" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.ExtensionKind" Value="workspace,web" />
+				<Property Id="Microsoft.VisualStudio.Code.LocalizedLanguages" Value="" />
+				<Property Id="Microsoft.VisualStudio.Code.EnabledApiProposals" Value="" />
+				
+				<Property Id="Microsoft.VisualStudio.Code.ExecutesCode" Value="true" />
+				
+				<Property Id="Microsoft.VisualStudio.Services.Links.Source" Value="https://github.com/interactive-data-language/vscode-idl.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Getstarted" Value="https://github.com/interactive-data-language/vscode-idl.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.GitHub" Value="https://github.com/interactive-data-language/vscode-idl.git" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Support" Value="https://github.com/interactive-data-language/vscode-idl/issues" />
+				<Property Id="Microsoft.VisualStudio.Services.Links.Learn" Value="https://interactive-data-language.github.io/vscode-idl/" />
+				
+				
+				<Property Id="Microsoft.VisualStudio.Services.GitHubFlavoredMarkdown" Value="true" />
+				<Property Id="Microsoft.VisualStudio.Services.Content.Pricing" Value="Free"/>
+
+				
+				
+			</Properties>
+			<License>extension/LICENSE.txt</License>
+			<Icon>extension/extension/images/idlicon.png</Icon>
+		</Metadata>
+		<Installation>
+			<InstallationTarget Id="Microsoft.VisualStudio.Code"/>
+		</Installation>
+		<Dependencies/>
+		<Assets>
+			<Asset Type="Microsoft.VisualStudio.Code.Manifest" Path="extension/package.json" Addressable="true" />
+			<Asset Type="Microsoft.VisualStudio.Services.Content.Details" Path="extension/README.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Content.Changelog" Path="extension/CHANGELOG.md" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Content.License" Path="extension/LICENSE.txt" Addressable="true" />
+<Asset Type="Microsoft.VisualStudio.Services.Icons.Default" Path="extension/extension/images/idlicon.png" Addressable="true" />
+		</Assets>
+	</PackageManifest>
