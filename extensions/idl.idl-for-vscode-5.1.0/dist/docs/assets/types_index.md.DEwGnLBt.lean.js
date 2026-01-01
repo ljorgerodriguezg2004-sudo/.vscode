@@ -1,1 +1,0 @@
-import{_ as t,c as a,o,ag as r}from"./chunks/framework.BgId8OS5.js";const h=JSON.parse('{"title":"Types","description":"","frontmatter":{},"headers":[],"relativePath":"types/index.md","filePath":"types/index.md"}'),i={name:"types/index.md"};function s(n,e,p,d,c,l){return o(),a("div",null,e[0]||(e[0]=[r("",11)]))}const u=t(i,[["render",s]]);export{h as __pageData,u as default};

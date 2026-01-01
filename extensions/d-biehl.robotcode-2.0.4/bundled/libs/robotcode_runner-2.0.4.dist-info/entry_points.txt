@@ -1,2 +1,0 @@
-[robotcode]
-runner = robotcode.runner.hooks

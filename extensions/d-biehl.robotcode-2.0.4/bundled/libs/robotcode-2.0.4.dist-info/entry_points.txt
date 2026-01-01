@@ -1,2 +1,0 @@
-[console_scripts]
-robotcode = robotcode.cli.__main__:main

@@ -1,2 +1,0 @@
-[robotcode]
-debugger = robotcode.debugger.hooks

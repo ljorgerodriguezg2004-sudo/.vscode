@@ -1,2 +1,0 @@
-[robotcode]
-repl_server = robotcode.repl_server.hooks
